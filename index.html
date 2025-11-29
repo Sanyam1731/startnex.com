@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Digital Marketing Agency - Social Media, Ad Shoots, Graphics Design, Packaging Design, Tech Solutions">
+    <title>StartNexSolutions - Digital Marketing Agency</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <div class="logo">
+                <i class="fas fa-rocket"></i> StartNexSolutions
+            </div>
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#services" class="nav-link">Services</a></li>
+                <li><a href="#packaging-showcase" class="nav-link">Packaging Showcase</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                <li><a href="#pricing" class="nav-link">Pricing</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Transform Your Business Digital</h1>
+            <p class="hero-subtitle"> The Digital Growth Agency</p>
+            <button class="cta-button">Get Started Today</button>
+        </div>
+        <div class="hero-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Comprehensive digital solutions tailored for your success</p>
+            
+            <div class="services-grid">
+                <!-- Digital Marketing -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Digital Marketing</h3>
+                    <p>Strategic campaigns to boost your online presence and drive conversions</p>
+                </div>
+
+                <!-- Social Media Handling -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-share-alt"></i>
+                    </div>
+                    <h3>Social Media Handling</h3>
+                    <p>Engaging content creation and community management across all platforms</p>
+                </div>
+
+                <!-- Ad Shoot -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3>Professional Ad Shoots</h3>
+                    <p>High-quality video production and photography for your brand campaigns</p>
+                </div>
+
+                <!-- Graphics Design -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Graphics Design</h3>
+                    <p>Creative visual designs that capture your brand identity perfectly</p>
+                </div>
+
+                <!-- Packaging Design -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-box"></i>
+                    </div>
+                    <h3>Packaging Design</h3>
+                    <p>Innovative packaging solutions that make your products stand out</p>
+                </div>
+
+                <!-- Tech Solutions -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Tech Solutions</h3>
+                    <p>Custom web development and technology integration for your business</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PACKAGING ANIMATION SECTION -->
+    <section id="packaging-showcase" class="packaging-showcase">
+        <div class="container">
+            <h2 class="section-title">Packaging Design in Action</h2>
+            <p class="section-subtitle">Experience our creative packaging solutions with interactive 3D visualization</p>
+            
+            <div class="packaging-container">
+                <div class="packaging-animator">
+                    <div class="package-box">
+                        <div class="box-face front">
+                            <div class="design-element">PREMIUM</div>
+                        </div>
+                        <div class="box-face back"></div>
+                        <div class="box-face right"></div>
+                        <div class="box-face left"></div>
+                        <div class="box-face top"></div>
+                        <div class="box-face bottom"></div>
+                    </div>
+                </div>
+                
+                <div class="packaging-controls">
+                    <h3>Interactive Package Viewer</h3>
+                    <div class="control-buttons">
+                        <button class="rotate-btn" id="rotateLeft">
+                            <i class="fas fa-undo"></i> Rotate Left
+                        </button>
+                        <button class="rotate-btn" id="rotateRight">
+                            <i class="fas fa-redo"></i> Rotate Right
+                        </button>
+                        <button class="rotate-btn" id="autoRotate">
+                            <i class="fas fa-sync"></i> Auto Rotate
+                        </button>
+                    </div>
+                    
+                    <div class="design-variants">
+                        <h4>Design Variants</h4>
+                        <button class="variant-btn active" data-variant="elegant">
+                            <i class="fas fa-gem"></i> Elegant
+                        </button>
+                        <button class="variant-btn" data-variant="modern">
+                            <i class="fas fa-cube"></i> Modern
+                        </button>
+                        <button class="variant-btn" data-variant="eco">
+                            <i class="fas fa-leaf"></i> Eco-Friendly
+                        </button>
+                        <button class="variant-btn" data-variant="luxury">
+                            <i class="fas fa-crown"></i> Luxury
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="packaging-features">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-pencil-alt"></i>
+                    </div>
+                    <h4>Custom Design</h4>
+                    <p>Tailored packaging solutions that reflect your brand identity</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <h4>Sustainable Materials</h4>
+                    <p>Eco-friendly packaging options for environmentally conscious brands</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-boxes"></i>
+                    </div>
+                    <h4>Mass Production</h4>
+                    <p>From prototypes to full-scale production with quality assurance</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO SECTION -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <h2 class="section-title">Recent Works</h2>
+            <p class="section-subtitle">Showcase of our successful projects</p>
+            
+            <div class="portfolio-grid">
+                <div class="portfolio-item">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #FFC107, #FFE082);"></div>
+                    <h3>E-commerce Platform Design</h3>
+                    <p>Complete brand redesign and website optimization</p>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #FFD54F, #FFC107);"></div>
+                    <h3>Social Media Campaign</h3>
+                    <p>Multi-platform marketing campaign execution</p>
+                </div>
+                <div class="portfolio-item">
+                    <div class="portfolio-image" style="background: linear-gradient(135deg, #FFF59D, #FFE082);"></div>
+                    <h3>Product Photography</h3>
+                    <p>Professional ad shoot and video production</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section id="pricing" class="pricing">
+        <div class="container">
+            <h2 class="section-title">Pricing Plans</h2>
+            <p class="section-subtitle">Choose the perfect plan for your business</p>
+            
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>Starter</h3>
+                    <div class="price">$299</div>
+                    <p class="price-period">/month</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> 3 Services</li>
+                        <li><i class="fas fa-check"></i> Social Media Posts (8)</li>
+                        <li><i class="fas fa-check"></i> Basic Graphics</li>
+                        <li><i class="fas fa-times"></i> Video Production</li>
+                        <li><i class="fas fa-times"></i> Custom Development</li>
+                    </ul>
+                    <button class="plan-button">Get Started</button>
+                </div>
+
+                <div class="pricing-card featured">
+                    <div class="badge">Popular</div>
+                    <h3>Professional</h3>
+                    <div class="price">$599</div>
+                    <p class="price-period">/month</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> All Services</li>
+                        <li><i class="fas fa-check"></i> Social Media Posts (20)</li>
+                        <li><i class="fas fa-check"></i> Advanced Graphics</li>
+                        <li><i class="fas fa-check"></i> 2 Video Productions</li>
+                        <li><i class="fas fa-times"></i> Custom Development</li>
+                    </ul>
+                    <button class="plan-button">Get Started</button>
+                </div>
+
+                <div class="pricing-card">
+                    <h3>Enterprise</h3>
+                    <div class="price">$999</div>
+                    <p class="price-period">/month</p>
+                    <ul class="features-list">
+                        <li><i class="fas fa-check"></i> All Services</li>
+                        <li><i class="fas fa-check"></i> Unlimited Posts</li>
+                        <li><i class="fas fa-check"></i> Premium Graphics</li>
+                        <li><i class="fas fa-check"></i> Unlimited Videos</li>
+                        <li><i class="fas fa-check"></i> Custom Development</li>
+                    </ul>
+                    <button class="plan-button">Get Started</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Let's discuss your project</p>
+            
+            <div class="contact-wrapper">
+                <form class="contact-form" id="contactForm">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <input type="tel" placeholder="Your Phone">
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="cta-button">Send Message</button>
+                </form>
+                
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>Address</h4>
+                            <p>123 Marketing Street, City, State 12345</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+1 (555) 123-4567</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>hello@digitalpro.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 DigitalPro. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
